@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+	<head>
+        
+<!-- jQuery library -->
+<!--        <script src="js/jquery-3.4.1.js"></script>-->
+<!--        <script src="js/jquery-3.4.1.min.js"></script>-->
+<!--        <script src="js/jquery-3.4.1.slim.js"></script>-->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+
+<!--        <script src="js/lab04-1.js"></script>-->
+                
+        <meta charset="utf-8">
+		<title>Lab04-1 </title>
+	</head>
+	<body>
+		<div id="col1">
+			<p> DOM Example</p>
+		</div>
+		<div id="col2">
+			<ul id="colorlist">
+				<li>Red</li>
+				<li>Green</li>
+                <li>Blue</li>
+                <li>Yellow</li>
+                <li>Grey</li>
+                <li>Black</li>
+			</ul>
+			<ol id="animallist">
+				<li>Dog</li>
+				<li>Cat</li>
+			</ol>
+		</div>
+        
+        <button>Change!</button>
+        
+        <script>
+
+           $("button").one("click", function(){ 
+                // 1. เปลี่ยนประโยค DOM Example เป็น My Lab04 jQuery DOM Example
+                $("#col1 p").text("My Lab04 jQuery DOM Example");
+
+                // 2. เปลี่ยนสีให้ตรงกับชื่อสีทุกสี
+                $("#colorlist li").each(function(){
+                    var colorName = $(this).text();
+                    $(this).css("color", colorName);
+                });
+
+                // 3. เปลี่ยนคำว่า Dog และ Cat ให้เป็นรูปหมาและแมวแทนตัวอักษร
+                $("#animallist li:eq(0)").html('<img src="image/Dog.jpg" width="100">');
+                $("#animallist li:eq(1)").html('<img src="image/Cat.jpg" width="100">');
+
+                // 4. เพิ่มสัตว์อีก 1 ประเภท "หนู" เข้าไปในลิสต์ (ให้ใส่รูป)
+                $("#animallist").append('<li><img src="image/Rat.jpg" width="100"></li>');
+            });
+
+        </script>
+	</body>
+</html>

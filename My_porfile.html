@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- Google Fonts (Prompt) -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #f5f7f2;
+            color: #454d43;
+            transition: background-color 0.3s ease;
+        }
+        .bg-sage {
+            background-color: #718b70 !important;
+        }
+        .bg-dark-sage {
+            background-color: #263b2b !important;
+        }
+        .text-sage {
+            color: #718b70 !important;
+        }
+        .btn-sage {
+            background-color: #718b70;
+            color: white;
+            border: none;
+        }
+        .btn-sage:hover {
+            background-color: #526b52;
+            color: white;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #718b70 0%, #4b634a 100%);
+            color: white;
+            border-radius: 16px;
+        }
+        .card {
+            border: none;
+            border-radius: 14px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        }
+        .cat-image {
+            width: 280px;
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar (Bootstrap Component) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark-sage sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">MY PROFILE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">ข้อมูลส่วนตัว</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#interests">ความชอบ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">รายวิชา</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#map">แผนที่คณะ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cat">แมวของฉัน</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-4">
+        
+        <!-- แถบปุ่มเปลี่ยนสีพื้นหลัง (เหลือ 3 สี) -->
+        <div class="card p-3 mb-4 text-center">
+            <div class="d-flex flex-wrap justify-content-center align-items-center gap-2">
+                <span class="fw-bold text-sage me-2"><i class="bi bi-palette"></i> Change Background:</span>
+                <button class="btn btn-sm btn-outline-success" onclick="changeBackground('#e8f0e5')">Light Green</button>
+                <button class="btn btn-sm btn-sage" onclick="changeBackground('#718b70')">Sage Green</button>
+                <button class="btn btn-sm btn-dark" style="background-color: #263b2b;" onclick="changeBackground('#263b2b')">Dark Green</button>
+            </div>
+        </div>
+
+        <!-- Hero Header (เปลี่ยนเป็น MY PROFILE ตามเดิม) -->
+        <header class="hero-section p-5 mb-4 text-center shadow-sm">
+            <span class="badge bg-light text-sage mb-2 px-3 py-2 rounded-pill">College of Computing, KKU</span>
+            <h1 class="display-5 fw-bold mb-2" style="letter-spacing: 3px;">MY PROFILE</h1>
+            <p class="lead mb-3">Personal Information & About Me</p>
+            <a href="https://www.facebook.com/aing.pisang?" target="_blank" class="btn btn-light text-sage fw-bold px-4 rounded-pill shadow-sm">
+                <i class="bi bi-facebook"></i> My Facebook ↗
+            </a>
+        </header>
+
+        <!-- Row 1: ข้อมูลส่วนตัว (ซ้าย) + งานอดิเรกและอาหารที่ชอบ (ขวา) -->
+        <div class="row g-4 mb-4">
+            <!-- Personal Information -->
+            <div class="col-lg-7" id="about">
+                <div class="card h-100 p-4">
+                    <h4 class="fw-bold text-sage border-bottom pb-2 mb-3">
+                        <i class="bi bi-person-badge"></i> Personal Information
+                    </h4>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span class="fw-bold text-sage">ชื่อ-นามสกุล</span>
+                            <span>อิงควรรณ พิศนุย</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span class="fw-bold text-sage">ชื่อเล่น</span>
+                            <span>อิง</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span class="fw-bold text-sage">วันเกิด</span>
+                            <span>24/08/2548</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span class="fw-bold text-sage">รหัสนักศึกษา</span>
+                            <span>673380139-3</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span class="fw-bold text-sage">คณะ / สาขา</span>
+                            <span>วิทยาลัยการคอมพิวเตอร์</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span class="fw-bold text-sage">มหาวิทยาลัย</span>
+                            <span>มหาวิทยาลัยขอนแก่น</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Hobbies & Favorite Food -->
+            <div class="col-lg-5" id="interests">
+                <div class="row g-4 h-100">
+                    <!-- Hobbies -->
+                    <div class="col-12">
+                        <div class="card p-4">
+                            <h4 class="fw-bold text-sage border-bottom pb-2 mb-3">
+                                <i class="bi bi-controller"></i> My Hobbies
+                            </h4>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge bg-sage fs-6 fw-normal px-3 py-2">🎮 เล่นเกม</span>
+                                <span class="badge bg-sage fs-6 fw-normal px-3 py-2">📖 อ่านนิยาย</span>
+                                <span class="badge bg-sage fs-6 fw-normal px-3 py-2">🎬 ดูหนัง</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Favorite Food -->
+                    <div class="col-12">
+                        <div class="card p-4">
+                            <h4 class="fw-bold text-sage border-bottom pb-2 mb-3">
+                                <i class="bi bi-cup-hot"></i> My Favorite Food
+                            </h4>
+                            <ol class="list-group list-group-numbered list-group-flush">
+                                <li class="list-group-item">เฟรนช์ฟรายส์</li>
+                                <li class="list-group-item">ชาบู</li>
+                                <li class="list-group-item">หมูกระทะ</li>
+                                <li class="list-group-item">ซูชิ</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row 2: ตารางเรียน (My Courses) -->
+        <div class="card p-4 mb-4" id="courses">
+            <h4 class="fw-bold text-sage border-bottom pb-2 mb-3">
+                <i class="bi bi-journal-bookmark"></i> My Courses
+            </h4>
+            <div class="table-responsive">
+                <table class="table table-hover table-bordered text-center align-middle mb-0">
+                    <thead class="bg-sage text-white">
+                        <tr>
+                            <th>Course Name</th>
+                            <th>Classroom</th>
+                            <th>SEC</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="fw-bold">CP373231</td>
+                            <td>SC9422</td>
+                            <td><span class="badge bg-secondary">01</span></td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">CP373122</td>
+                            <td>SC6204</td>
+                            <td><span class="badge bg-secondary">01</span></td>
+                        </tr>
+                        <tr>
+                            <td class="fw-bold">GE362198</td>
+                            <td>GL</td>
+                            <td><span class="badge bg-secondary">04</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Row 3: แผนที่คณะ (ซ้าย) + รูปแมว (ขวา) -->
+        <div class="row g-4 mb-4">
+            <!-- Faculty Map -->
+            <div class="col-md-7" id="map">
+                <div class="card h-100 p-4">
+                    <h4 class="fw-bold text-sage border-bottom pb-2 mb-2">
+                        <i class="bi bi-geo-alt"></i> Faculty Map
+                    </h4>
+                    <p class="text-muted small mb-3">แผนที่คณะ วิทยาลัยการคอมพิวเตอร์ มหาวิทยาลัยขอนแก่น</p>
+                    <div class="ratio ratio-16x9 rounded overflow-hidden">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3217.307554685369!2d102.8228752496084!3d16.473257149249918!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31228b1daee27277%3A0x4d95131862f3456e!2zU0MwOSDguK3guLLguITguLLguKPguKfguLTguJfguKLguKfguLTguKDguLLguKog4LiE4LiT4Liw4Lin4Li04LiX4Lii4Liy4Lio4Liy4Liq4LiV4Lij4LmMIOC4oeC4q-C4suC4p-C4tOC4l-C4ouC4suC4peC4seC4ouC4guC4reC4meC5geC4geC5iOC4mQ!5e0!3m2!1sen!2sth!4v1794811504111!5m2!1sen!2sth"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- My Cat -->
+            <div class="col-md-5" id="cat">
+                <div class="card h-100 p-4 text-center d-flex flex-column justify-content-between">
+                    <div>
+                        <h4 class="fw-bold text-sage border-bottom pb-2 mb-3">
+                            <i class="bi bi-heart"></i> My Cat
+                        </h4>
+                        <div class="my-3">
+                            <img id="catImage" src="image/Mycat.jpeg" onerror="this.onerror=null; this.src='image/Mycat.jpg';" alt="My Cat" class="cat-image mx-auto">
+                        </div>
+                    </div>
+                    <div>
+                        <button class="btn btn-sage px-4 rounded-pill" onclick="toggleCat()">
+                            <i class="bi bi-eye-slash"></i> Hide / Show Cat
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="card p-3 text-center">
+            <h5 class="text-sage fw-bold mb-0">Thank You ♡</h5>
+        </footer>
+
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // ซ่อนหรือแสดงรูปแมว
+        function toggleCat() {
+            let cat = document.getElementById("catImage");
+            if (cat.style.display === "none") {
+                cat.style.display = "inline-block";
+            } else {
+                cat.style.display = "none";
+            }
+        }
+
+        // เปลี่ยนสีพื้นหลัง
+        function changeBackground(color) {
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+</body>
+</html>
